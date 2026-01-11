@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# 🚗 Uber Ride-Sharing System - DSA Project
 
 
@@ -228,3 +229,7 @@ This project is for educational purposes.
 
 
 
+=======
+# uber-ride-sharing-dsa
+DSA Project - Uber-like Ride Sharing System with Dijkstra &amp; A* algorithms
+>>>>>>> 4ae4431ce615decbfdc96973c018ad16bd5bfe84
